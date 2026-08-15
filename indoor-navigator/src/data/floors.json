@@ -1,0 +1,8 @@
+[
+  { "id": "T-G", "building_id": "T", "name": "G Floor", "width_m": 30, "height_m": 25, "map_asset": "/assets/maps/svg/T-G.svg", "status": "active" },
+  { "id": "T-B2", "building_id": "T", "name": "B2 Floor", "width_m": 30, "height_m": 25, "map_asset": "/assets/maps/svg/T-B2.svg", "status": "active" },
+  { "id": "O-O", "building_id": "O", "name": "Outside", "width_m": 172, "height_m": 151, "map_asset": "/assets/maps/svg/O.svg", "status": "active" },
+  { "id": "PMR-G", "building_id": "PMR", "name": "G Floor", "width_m": 16, "height_m": 22, "map_asset": "/assets/maps/svg/PMR-G.svg", "status": "active" },
+  { "id": "PMR-2", "building_id": "PMR", "name": "2 Floor", "width_m": 16, "height_m": 22, "map_asset": "/assets/maps/svg/PMR-2.svg", "status": "active" },
+  { "id": "PMR-3", "building_id": "PMR", "name": "3 Floor", "width_m": 16, "height_m": 22, "map_asset": "/assets/maps/svg/PMR-3.svg", "status": "active" }
+]

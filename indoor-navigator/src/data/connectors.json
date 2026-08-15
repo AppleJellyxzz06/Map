@@ -1,0 +1,45 @@
+[
+  {
+    "id": "T-LIFT-001",
+    "type": "elevator",
+    "name": "T-Build elevator connection",
+    "nodes": [
+      "T-G-LGT",
+      "T-B2-LB2T"
+    ],
+    "status": "active",
+    "enabled": true,
+    "metadata": {
+      "reason": "The source labels both nodes as lifts and they are treated as the same physical elevator connection."
+    }
+  },
+  {
+    "id": "T-STAIR-001",
+    "type": "stairs",
+    "name": "T-Build stair connection",
+    "nodes": [
+      "T-G-SGT",
+      "T-B2-SB2T"
+    ],
+    "status": "active",
+    "enabled": true,
+    "metadata": {
+      "reason": "The source labels both nodes as stairs and they are treated as the same physical stair connection."
+    }
+  },
+  {
+    "id": "PMR-LIFT-001",
+    "type": "elevator",
+    "name": "PMR-Build lift connection",
+    "nodes": [
+      "PMR-G-SGPMR",
+      "PMR-2-S2PMR",
+      "PMR-3-S3PMR"
+    ],
+    "status": "active",
+    "enabled": true,
+    "metadata": {
+      "reason": "The source labels the PMR nodes as lifts across multiple floors and they are treated as a single vertical connector chain."
+    }
+  }
+]

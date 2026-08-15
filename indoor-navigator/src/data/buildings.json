@@ -1,0 +1,5 @@
+[
+  { "id": "T", "name": "T-Build", "status": "active" },
+  { "id": "O", "name": "Outside", "status": "active" },
+  { "id": "PMR", "name": "PMR-Build", "status": "active" }
+]

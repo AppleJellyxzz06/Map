@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "map": { "id": "T-Build", "name": "T-Build", "unit": "meter" },
+  "routing": {
+    "algorithm": "A*",
+    "default_cost": "distance_m",
+    "allow_stairs": true,
+    "allow_elevator": true,
+    "allow_outside": true,
+    "avoid_inaccessible": false
+  }
+}
